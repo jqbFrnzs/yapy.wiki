@@ -27,6 +27,10 @@ Całość interakcji z systemem opiera się na wpisywaniu/wklejaniu struktur YAM
 okien tekstowych, wygenerowanych we frameworku webowym Flask oraz naciśnięciu przycisku
 pod oknem tekstowym (button) wykonującym akcję i przekierowującym użytkownika do strony z
 treścią wyjściową procesu parsowania wyświetlającą rezultat końcowy - oczekiwany.
+
+
+
+
 ![image](https://github.com/jqbFrnzs/yapy/assets/61844166/8848f1f5-d877-4324-857d-3becd1a81215)
 
 
