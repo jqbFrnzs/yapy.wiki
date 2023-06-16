@@ -30,6 +30,9 @@ treścią wyjściową procesu parsowania wyświetlającą rezultat końcowy - oc
 <br>
 ![image](https://github.com/jqbFrnzs/yapy/assets/61844166/8848f1f5-d877-4324-857d-3becd1a81215)
 <br>
+<br>
+<br>
+<br>
 ![image](https://github.com/jqbFrnzs/yapy/assets/61844166/4fd3eda7-f0cd-4faf-be3e-3a387342f162)
 
 
