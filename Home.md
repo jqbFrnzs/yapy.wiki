@@ -90,28 +90,28 @@ Struktura projektu prezentuje się w następujący sposób:
 <br>
 <br>
 <br>
-Opis funkcjonalności:
+Opis funkcjonalności:<br>
 W pliku py_parser.py znajduje się klasa PythonParser odpowiedzialna za funkcjonalności związanymi z
 parsowaniem struktur języka Python do struktur YAML. Jej główna metoda to `parse_to_yaml()` -
 analizuje ona input struktury Python wprowadzonej w oknie tekstowym I na jego podstawie
-transformuje go do formatu YAML.<br>
+transformuje go do formatu YAML.<br><br>
 W pliku **yml_parser.py** znajduje się klasa YamlParser odpowiedzialna za funkcjonalności związanymi z
 parsowaniem struktur języka Python do struktur YAML. Jej główna metoda to `parse_to_python()` -
 analizuje ona input struktury YAML wprowadzonej w oknie tekstowym I na jego podstawie transformuje
-go do formatu obiektu języka docelowego, w tym przypadku do Pythona.<br>
+go do formatu obiektu języka docelowego, w tym przypadku do Pythona.<br><br>
 Plik **hello.py** stanowi główny entry point programu, definiuje on ścieżkę (route) dla web frameworka
 python, która odpowiada za obsługę zapytań HTTP/HTTPS Get oraz Post dla root katalogu (/) aplikacji.
 Tworzone są w nim 2 obiekty klas Parsera YAML jak i Python. W zależności od tego które okna tekstowe
 zostaną wypełnione I który przycisk kliknięty przez użytkownika - dokonują one obsłużenia (handlingu)
-logiki serializacji lub deserializacji wprowadzonych struktur.<br>
+logiki serializacji lub deserializacji wprowadzonych struktur.<br><br>
 Plik **index.html** to główny plik, w którym renderowany jest dynamicznie przez Flaska główny interfejs
 programu. Posiada on formularze html, na których podstawie, w przypadku wypełnienia strukturami
 przez użytkownika obsługiwane są dynamicznie przez Flask za pomocą sprecyzowanych wyrażeń
-warunkowych.<br>
+warunkowych.<br><br>
 Plik **output.html** zostaje wypełniony danymi wyjściowymi dla parsowania w zależności od wybrania typu
 parsowania. Użytkownikowi zostaje automatycznie zwrócona ta strona przez aplikację po kliknięciu
 przycisku dla wybranego typu parsowania. W pliku znajduje się jeden znacznik html `<pre>{{ yaml_output`
-`}}</pre>` - przechowuje on wartość renderowaną przez silnik JINJA2 dostępny w frameworku Flask.<br>
+`}}</pre>` - przechowuje on wartość renderowaną przez silnik JINJA2 dostępny w frameworku Flask.<br><br><br>
 ## 5) Wnioski
 Projekt pozwolił zapoznać się z wzorcami projektowymi oraz rozwinąć świadomość odnośnie
 obiektowego paradygmatu w kontekście programowania. Całość projektu udało się zrealizować zgodnie
