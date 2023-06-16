@@ -90,7 +90,7 @@ Struktura projektu prezentuje się w następujący sposób:
 <br>
 <br>
 <br>
-Opis funkcjonalności:<br>
+## Opis funkcjonalności:<br><br>
 W pliku py_parser.py znajduje się klasa PythonParser odpowiedzialna za funkcjonalności związanymi z
 parsowaniem struktur języka Python do struktur YAML. Jej główna metoda to `parse_to_yaml()` -
 analizuje ona input struktury Python wprowadzonej w oknie tekstowym I na jego podstawie
