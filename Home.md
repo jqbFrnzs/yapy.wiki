@@ -13,6 +13,9 @@ struktur python do składni YAML. Całość została napisana zgodnie z paradygm
 (OOP) - tak jak zostało to przedstawione w wytycznych projektowych przez prowadzącego zajęcia
 z przedmiotu Technologie Obiektowe.
 
+![image](https://github.com/jqbFrnzs/yapy/assets/61844166/b4c79e5d-ece7-4d4e-bd6b-63294270b87c)
+
+
 ## 2) Technologie
 Do napisania oprogramowania wykorzystano:
 • IDE – Visual Studio Code
